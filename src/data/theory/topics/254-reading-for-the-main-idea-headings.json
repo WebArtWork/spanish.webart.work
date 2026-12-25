@@ -1,0 +1,52 @@
+{
+	"n": 254,
+	"slug": "254-reading-for-the-main-idea-headings",
+	"title": {
+		"en": "Reading for the main idea: headings",
+		"ua": "Як дібрати заголовок до тексту"
+	},
+	"short": {
+		"en": "In this task you match short paragraphs with headings. Ask one question about each paragraph: what is it about as a whole? Then choose the heading that covers all of it. A heading usually says the idea in other words: a paragraph about «ir en bicicleta al instituto» may be called «Sobre dos ruedas». A word that appears in both can be a trap.",
+		"ua": "У цьому завданні короткі абзаци треба поєднати із заголовками. Про кожен абзац запитайте себе: про що він загалом? Потім виберіть заголовок, який охоплює його весь. Зазвичай він передає думку іншими словами: абзац про «ir en bicicleta al instituto» може називатися «Sobre dos ruedas» (На двох колесах). Однакове слово в тексті й заголовку часто буває пасткою."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The reading part of the НМТ can ask you to give a heading to each short text. You do the same when you choose which article in a Spanish magazine is worth opening. The task checks whether you understand the whole idea, not every word, so you can succeed even if some words are new.",
+			"rules": "The main idea (la idea principal) is what most sentences of a paragraph talk about. Details such as names, times and examples only support it. A good heading (el título) covers the whole paragraph. A heading that fits just one sentence is too narrow, and one that could stand over any text is too wide. The correct option rarely copies the text: it uses synonyms or a more general word, for example «comida» for bread, fruit and soup. It helps to ask first: who is acting here, and what changes or happens?",
+			"method": "el título, los títulos (heading); el párrafo, los párrafos (paragraph); el tema (topic); la idea principal (main idea). Useful synonym pairs: estudiar and aprender cosas en el instituto; ahorrar (save money) and gastar menos; el tiempo libre (free time) and las aficiones (hobbies); ayudar and echar una mano. Words that turn the idea: pero, sin embargo (however), aunque (although), en cambio (on the other hand). The idea often stands after them. Some headings are extra.",
+			"example": "1) Read all the headings and note how they differ. 2) Read the whole paragraph without stopping at new words. 3) Say its idea to yourself in one short sentence in Ukrainian. 4) Find the heading closest to that sentence. 5) Check that it fits the beginning and the end. 6) Compare similar headings and cross out used ones. If you hesitate between two options, check which one explains more sentences of the paragraph.",
+			"mistakes": "Paragraph: «Antes Sofía compraba muchas cosas sin pensar. Ahora apunta sus gastos en una libreta y espera una semana antes de comprar algo caro. Así ya tiene dinero para un viaje.» Headings: A Un viaje inolvidable; B Aprender a no gastar de más; C Mi libreta favorita. Solution: all sentences speak about how she spends money. The trip and the notebook are details. Answer: B. Try it: «En mi barrio los vecinos plantan flores, pintan bancos y limpian el parque los sábados.» A Cuidamos juntos el barrio; B Las flores de primavera. (Answer: A.)",
+			"practice": "Students take a heading because it repeats a word from the text. They read only the first sentence, although the idea may appear after «pero» or at the end. They choose a heading that is true for one detail, or one that is interesting but says more than the text does. Finding exact facts such as a time or a price is a different task. Do not use your own knowledge of the topic: judge only by what the paragraph says.",
+			"related": "Scanning: matching situations to notices (#257); Reading for detail: multiple choice (#259); Cause, result, purpose and contrast (#183)"
+		},
+		"ua": {
+			"idea": "У читанні на НМТ може бути завдання дібрати заголовок до кожного короткого тексту. Так само ви вирішуєте, яку статтю в іспанському журналі варто відкрити. Завдання перевіряє, чи зрозуміли ви загальну думку, а не кожне слово, тож упоратися можна навіть тоді, коли є незнайомі слова.",
+			"rules": "Головна думка («la idea principal») є тим, про що говорить більшість речень абзацу. Подробиці, як-от імена, години чи приклади, лише підтримують її. Добрий заголовок («el título») охоплює весь абзац. Заголовок, що пасує тільки одному реченню, занадто вузький, а такий, що підійшов би до будь-якого тексту, занадто широкий. Правильний варіант рідко повторює слова тексту: у ньому синоніми або загальніше слово, наприклад «comida» (їжа) замість хліба, фруктів і супу. Корисно спершу запитати: хто тут діє і що в його житті змінилося чи відбувається?",
+			"method": "el título, los títulos (заголовок); el párrafo, los párrafos (абзац); el tema (тема); la idea principal (головна думка). Корисні пари синонімів: «estudiar» та «aprender cosas en el instituto»; «ahorrar» (заощаджувати) та «gastar menos» (витрачати менше); «el tiempo libre» (вільний час) та «las aficiones» (захоплення); «ayudar» та «echar una mano» (підсобити). Слова, що повертають думку: «pero» (але), «sin embargo» (проте), «aunque» (хоча), «en cambio» (натомість). Головне часто стоїть саме після них. Деякі заголовки зайві.",
+			"example": "1) Прочитайте всі заголовки й помітьте, чим вони різняться. 2) Прочитайте весь абзац, не зупиняючись на нових словах. 3) Скажіть собі його думку одним коротким реченням українською. 4) Знайдіть заголовок, найближчий до цього речення. 5) Перевірте, чи він пасує і початку, і кінцю. 6) Порівняйте схожі заголовки та викресліть використані. Якщо вагаєтеся між двома варіантами, перевірте, який із них пояснює більше речень абзацу.",
+			"mistakes": "Абзац: «Antes Sofía compraba muchas cosas sin pensar. Ahora apunta sus gastos en una libreta y espera una semana antes de comprar algo caro. Así ya tiene dinero para un viaje.» Заголовки: A «Un viaje inolvidable»; B «Aprender a no gastar de más»; C «Mi libreta favorita». Розв’язання: усі речення про те, як дівчина витрачає гроші. Поїздка й записник є подробицями. Відповідь: B. Спробуйте самі: «En mi barrio los vecinos plantan flores, pintan bancos y limpian el parque los sábados.» A «Cuidamos juntos el barrio»; B «Las flores de primavera». (Відповідь: A.)",
+			"practice": "Учні беруть заголовок тому, що в ньому повторено слово з тексту. Читають лише перше речення, хоча головне може з’явитися після «pero» або наприкінці. Вибирають заголовок, правдивий лише для однієї подробиці, або цікавий, але такий, що каже більше, ніж текст. Пошук точних фактів, як-от година чи ціна, є іншим завданням. Не спирайтеся на власні знання про тему: судіть лише за тим, що сказано в абзаці.",
+			"related": "Як зіставити ситуацію з оголошенням (#257); Запитання з вибором відповіді до тексту (#259); Причина, наслідок, мета, допуст (#183)"
+		}
+	}
+}

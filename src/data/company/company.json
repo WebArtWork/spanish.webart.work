@@ -1,0 +1,224 @@
+{
+	"_id": "",
+	"logo": "/logo.svg",
+	"name": "Spanish",
+	"title": "Spanish | Learn it, practise it, prove it",
+	"description": "Spanish for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+	"siteUrl": "https://spanish.webart.work",
+	"image": "https://spanish.webart.work/logo.svg",
+	"defaultSeo": {
+		"title": "Spanish | Learn it, practise it, prove it",
+		"description": "Spanish for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+		"image": "/seo/cover.jpg"
+	},
+	"pageSeo": {
+		"/": {
+			"title": "Spanish | Learn it, practise it, prove it",
+			"description": "Spanish for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory": {
+			"title": "Spanish theories",
+			"description": "Explore all 30 Spanish theories across 16 topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short Spanish theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full Spanish theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "Spanish practice",
+			"description": "Spanish questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "Spanish climb",
+			"description": "Spanish questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "Spanish World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How Spanish handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the Spanish learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for Spanish.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your Spanish profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/003-articles-el-un-or-no-article": {
+			"title": "Articles: el, un or no article",
+			"description": "Spanish has a definite article (el, la, los, las) and an indefinite one (un, una, unos, unas). Use un for something new: Hay un parque cerca (there is a park nearby). Use el for so",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/018-object-pronouns-lo-la-le-se": {
+			"title": "Object pronouns: lo, la, le, se",
+			"description": "Object pronouns replace a noun that was already mentioned. Lo, la, los, las stand for the direct object: ¿El libro? Lo tengo (The book? I have it). Le and les stand for the person ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/042-comparing-mas-menos-tan-mejor": {
+			"title": "Comparing: más, menos, tan, mejor",
+			"description": "To compare, Spanish uses más ... que (more than), menos ... que (less than) and tan ... como (as ... as): Kyiv es más grande que Lviv (Kyiv is bigger than Lviv). A few words have t",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/060-por-or-para": {
+			"title": "Por or para",
+			"description": "Por and para can both be translated by «для», «за» or «через», but they look in different directions. Por speaks about the cause, the way or an exchange: Gracias por la ayuda (than",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/082-ser-or-estar": {
+			"title": "Ser or estar",
+			"description": "Spanish has two verbs for \"to be\". Ser says who or what something is, where it comes from, what it is like by nature, and when or where an event takes place: Soy de Lviv (I am from",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/085-the-present-stem-changing-and-irregular-verbs": {
+			"title": "The present: stem-changing and irregular verbs",
+			"description": "Many common Spanish verbs change in the Presente de Indicativo. In some, the stem vowel changes when it is stressed: e to ie (quiero, \"I want\"), o to ue (puedo, \"I can\") or e to i ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/089-gustar-encantar-doler": {
+			"title": "Gustar, encantar, doler",
+			"description": "With gustar (to please) the thing you like is the subject, and the person is shown by a pronoun: me, te, le, nos, os, les. So the verb agrees with the thing: Me gusta el té (\"I lik",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/098-preterito-perfecto-compuesto-or-perfecto-simple": {
+			"title": "Pretérito Perfecto Compuesto or Perfecto Simple",
+			"description": "Both tenses speak about finished actions. In Spain, the Pretérito Perfecto Compuesto (he hablado) is used when the time is still open or connected with now: hoy, esta semana, este ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/103-preterito-imperfecto-or-perfecto-simple": {
+			"title": "Pretérito Imperfecto or Perfecto Simple",
+			"description": "In a story about the past, the Pretérito Imperfecto (hablaba) paints the background: what things were like, what used to happen, what was going on. The Pretérito Perfecto Simple (h",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/107-pluscuamperfecto-what-happened-earlier": {
+			"title": "Pluscuamperfecto: what happened earlier",
+			"description": "The Pretérito Pluscuamperfecto shows that one past action happened before another past moment. It is formed with había (the Imperfecto of haber) and the past participle: había comi",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/116-futuro-simple-and-ir-a": {
+			"title": "Futuro Simple and ir a",
+			"description": "Spanish speaks about the future in two main ways. Ir a + infinitive is for plans and things that are about to happen: Voy a estudiar (I am going to study). The Futuro Simple is one",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/119-condicional-simple-politeness-advice-wishes": {
+			"title": "Condicional Simple: politeness, advice, wishes",
+			"description": "The Condicional Simple often matches the English «would». It is built from the whole infinitive and the endings ía, ías, ía, íamos, íais, ían: hablaría, comería, viviría. Spanish u",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/126-the-imperative-commands-and-prohibitions": {
+			"title": "The imperative: commands and prohibitions",
+			"description": "The Imperativo is used for orders, requests, instructions and advice: Abre la ventana (open the window). Spanish has its own forms for tú, usted, vosotros and ustedes. A prohibitio",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/134-presente-de-subjuntivo-the-forms": {
+			"title": "Presente de Subjuntivo: the forms",
+			"description": "The Subjuntivo is a mood for wishes, doubts, feelings and other things that are not stated as facts. To form the present, take the yo form of the present, drop o and add the «oppos",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/137-indicative-or-subjunctive-in-clauses": {
+			"title": "Indicative or subjunctive in clauses",
+			"description": "In a clause after que or cuando, the Indicativo presents something as a fact or an opinion, and the Subjuntivo presents it as a wish, a feeling, a doubt or something still to come.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/142-si-clauses-real-and-unreal-conditions": {
+			"title": "Si clauses: real and unreal conditions",
+			"description": "A sentence with si (if) has a condition and a result. If the condition is quite possible, Spanish uses the Presente de Indicativo after si: Si tengo tiempo, te ayudaré (If I have t",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/154-verbal-periphrases-tener-que-soler-volver-a-seguir": {
+			"title": "Verbal periphrases: tener que, soler, volver a, seguir",
+			"description": "A verbal periphrasis is a pair of verbs with one meaning. The first verb changes with the person and tense and shows obligation, habit, repetition or continuation. The second one n",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/169-the-passive-and-sentences-with-se": {
+			"title": "The passive and sentences with se",
+			"description": "When the action or the object matters more than the doer, Spanish has two common ways. The passive uses ser and a past participle that agrees with the subject: La casa fue construi",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/176-reported-speech-and-the-agreement-of-tenses": {
+			"title": "Reported speech and the agreement of tenses",
+			"description": "Reported speech passes on someone's words after decir que, preguntar si and similar verbs. The persons and the words for time and place change. After a past verb (dijo, preguntó) t",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/183-cause-result-purpose-and-contrast": {
+			"title": "Cause, result, purpose and contrast",
+			"description": "Linking words show how two ideas are connected. Porque and como give a cause, por eso and así que give a result, para and para que give a purpose, aunque and sin embargo show a con",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/195-people-character-family-relationships": {
+			"title": "People: character, family, relationships",
+			"description": "This topic helps you describe a person, talk about your family and say how people get on. Character usually goes with ser: Mi hermana es alegre y generosa (my sister is cheerful an",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/197-health-food-and-sport": {
+			"title": "Health, food and sport",
+			"description": "This topic helps you talk about healthy habits, food, sport and a visit to the doctor. Pain is often expressed with doler: Me duele la cabeza (I have a headache), Me duelen las pie",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/200-school-education-and-work": {
+			"title": "School, education and work",
+			"description": "This topic helps you talk about lessons, exams, studies and your future profession. To pass an exam is aprobar, to fail it is suspender: He aprobado Historia, pero he suspendido Fí",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/205-travel-and-transport": {
+			"title": "Travel and transport",
+			"description": "This topic helps you travel: buy a ticket, find the platform, change trains, book a room and ask the way. Quiero un billete de ida y vuelta a Toledo (I want a return ticket to Tole",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/209-nature-and-the-environment": {
+			"title": "Nature and the environment",
+			"description": "This topic helps you talk about the weather, natural disasters, pollution and protecting nature. Weather often uses hacer: Hace mucho frío (it is very cold). Fog and clouds use hay",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/232-verbs-with-prepositions-pensar-en-sonar-con": {
+			"title": "Verbs with prepositions: pensar en, soñar con",
+			"description": "Many Spanish verbs need their own preposition before the next word: pensar en (to think about), soñar con (to dream about), depender de (to depend on), aprender a (to learn to). Th",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/254-reading-for-the-main-idea-headings": {
+			"title": "Reading for the main idea: headings",
+			"description": "In this task you match short paragraphs with headings. Ask one question about each paragraph: what is it about as a whole? Then choose the heading that covers all of it. A heading ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/257-scanning-matching-situations-to-notices": {
+			"title": "Scanning: matching situations to notices",
+			"description": "In this task you get people with wishes and several short notices. You do not translate every word: you look for conditions. Underline what each person needs: day, age, price, leve",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/259-reading-for-detail-multiple-choice": {
+			"title": "Reading for detail: multiple choice",
+			"description": "In this task you read a longer text and choose one of several answers to each question. The right answer is in the text, but usually in other words. Find the place, read it careful",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/267-gapped-texts-grammar-and-links": {
+			"title": "Gapped texts: grammar and links",
+			"description": "In this task words or parts of sentences are missing from a text. Grammar and links tell you what fits. Look to the left and to the right of the gap: what form is needed, what is t",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

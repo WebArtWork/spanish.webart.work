@@ -1,0 +1,52 @@
+{
+	"n": 257,
+	"slug": "257-scanning-matching-situations-to-notices",
+	"title": {
+		"en": "Scanning: matching situations to notices",
+		"ua": "Як зіставити ситуацію з оголошенням"
+	},
+	"short": {
+		"en": "In this task you get people with wishes and several short notices. You do not translate every word: you look for conditions. Underline what each person needs: day, age, price, level. Then find the notice that meets all of them. «Gratis excepto los domingos» (free except on Sundays) does not help someone who wants a free visit on Sunday. Some notices are extra.",
+		"ua": "У цьому завданні є люди з їхніми бажаннями та кілька коротких оголошень. Не треба перекладати кожне слово: шукайте умови. Підкресліть, що потрібно людині: день, вік, ціна, рівень. Потім знайдіть оголошення, яке задовольняє все. «Gratis excepto los domingos» (безкоштовно, крім неділі) не підійде тому, хто хоче безкоштовно прийти саме в неділю. Деякі оголошення зайві."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The reading part of the НМТ can ask you to match situations with short texts. In real life you check a poster of a sports club or a summer course in Spain in the same way. Notices are short, but every word in them can matter, so the skill is to read the right words carefully.",
+			"rules": "Scanning means moving your eyes over a text to find particular information. A notice suits a person only if every important condition agrees. One wrong condition is enough to reject it. Several notices often have the same subject, for example two dance courses, and differ in one detail only. So read the situation first and know what you are looking for. You do not have to remember the whole text: it is enough to know where the day, age, price or requirement is mentioned. A good trick is to turn each situation into a short list, for example: child, Sunday, free.",
+			"method": "el anuncio, los anuncios (advertisement, notice); el requisito, los requisitos (requirement). Signal words: solo (only), excepto and salvo (except), a partir de los 12 años (from age 12, twelve included), menores de 16 (younger than 16), al menos (at least), gratis and entrada libre (free), no hace falta experiencia (no experience needed), para principiantes (for beginners), de nivel avanzado (advanced), de lunes a viernes (Monday to Friday), los fines de semana (at weekends), con inscripción previa (with registration), plazas agotadas (no places left). Days with los mean a habit: los lunes (on Mondays). The answer is often paraphrased: «No tengo dinero» and «La actividad es gratuita».",
+			"example": "1) Read the situations. 2) Underline two or three conditions in each. 3) Scan the notices for the subject and keep the likely ones. 4) Check the conditions one by one. 5) Cross out used notices. Some notices are extra, so never force a match just because one notice is left. At the end read every pair once more: the person and the notice.",
+			"mistakes": "Situation: Olia is 14, has never danced and is free only on Fridays. A: «Baile moderno para principiantes, de 12 a 16 años, los martes.» B: «Baile moderno a partir de los 13 años, los viernes, no hace falta experiencia.» C: «Grupo de baile busca chicos con dos años de práctica, los viernes.» Solution: A has the wrong day, C wants experience, B meets all the conditions. Answer: B. Try it: Pablo wants a free event for children on Sunday. «Teatro de títeres, domingos, 5 euros» or «Cuentacuentos infantil, domingos, entrada libre». (Answer: the storytelling.)",
+			"practice": "Students choose a notice because of one matching word and do not check the rest. They miss small words: «excepto los lunes» means every day but Monday, and «menores de 12» does not include a twelve-year-old. «Hasta las 18:00» (until) and «desde las 18:00» (from) are opposites. Unknown words that no condition needs may be left. Choosing headings is a different task. Do not guess: if a notice does not say that something is free, do not assume it. Age, price, time and date often decide between two similar notices.",
+			"related": "Reading for the main idea: headings (#254); Reading for detail: multiple choice (#259); Travel and transport (#205)"
+		},
+		"ua": {
+			"idea": "У читанні на НМТ може бути завдання зіставити ситуації з короткими текстами. У житті ви так само перевіряєте афішу спортивної секції чи літніх курсів в Іспанії: чи вона вам підходить. Оголошення короткі, але кожне слово в них може бути важливим, тому треба вміти уважно читати саме потрібні слова.",
+			"rules": "Scanning означає пробігати текст очима, щоб знайти певну інформацію. Оголошення підходить людині лише тоді, коли збігаються всі важливі умови. Досить однієї неправильної умови, щоб його відкинути. Часто кілька оголошень мають одну тему, наприклад два танцювальні курси, і різняться лише однією деталлю. Тому спочатку читайте ситуацію, щоб знати, що саме шукаєте. Не треба запам’ятовувати весь текст: досить знати, де названо день, вік, ціну чи вимогу. Зручно перетворити кожну ситуацію на короткий перелік, наприклад: дитина, неділя, безкоштовно.",
+			"method": "el anuncio, los anuncios (оголошення); el requisito, los requisitos (вимога). Слова-сигнали: «solo» (лише), «excepto» та «salvo» (крім), «a partir de los 12 años» (з 12 років, дванадцять входить), «menores de 16» (молодші за 16), «al menos» (щонайменше), «gratis» та «entrada libre» (безкоштовно), «no hace falta experiencia» (досвід не потрібен), «para principiantes» (для початківців), «de nivel avanzado» (для досвідчених), «de lunes a viernes» (з понеділка по п’ятницю), «los fines de semana» (у вихідні), «con inscripción previa» (за попереднім записом), «plazas agotadas» (місць немає). Дні з «los» означають повторюваність: «los lunes» (щопонеділка). Відповідь часто перефразовано: у ситуації «No tengo dinero», а в оголошенні «La actividad es gratuita».",
+			"example": "1) Прочитайте ситуації. 2) Підкресліть у кожній дві-три умови. 3) Пробіжіть оголошення, шукаючи потрібну тему, і залиште ймовірні. 4) Перевірте умови по черзі. 5) Викреслюйте використані оголошення. Деякі з них зайві, тому не приєднуйте оголошення силоміць лише тому, що воно лишилося. Наприкінці ще раз перечитайте кожну пару: людину та її оголошення.",
+			"mistakes": "Ситуація: Олі 14 років, вона ніколи не танцювала й вільна лише в п’ятницю. A: «Baile moderno para principiantes, de 12 a 16 años, los martes.» B: «Baile moderno a partir de los 13 años, los viernes, no hace falta experiencia.» C: «Grupo de baile busca chicos con dos años de práctica, los viernes.» Розв’язання: в A не той день, C потребує досвіду, B задовольняє всі умови. Відповідь: B. Спробуйте самі: Павло шукає безкоштовну подію для дітей у неділю. «Teatro de títeres, domingos, 5 euros» чи «Cuentacuentos infantil, domingos, entrada libre». (Відповідь: cuentacuentos.)",
+			"practice": "Учні вибирають оголошення через одне знайоме слово й не перевіряють решту. Вони пропускають маленькі слова: «excepto los lunes» означає всі дні, крім понеділка, а «menores de 12» не охоплює дванадцятирічних. «Hasta las 18:00» (до 18:00) і «desde las 18:00» (з 18:00) протилежні. Незнайомі слова, яких не стосується жодна умова, можна пропустити. Добір заголовків є іншим завданням. Не здогадуйтеся: якщо не сказано, що щось безкоштовне, не вважайте його таким. Вік, ціна, година та дата часто вирішують, яке з двох схожих оголошень правильне.",
+			"related": "Як дібрати заголовок до тексту (#254); Запитання з вибором відповіді до тексту (#259); Подорожі та транспорт (#205)"
+		}
+	}
+}

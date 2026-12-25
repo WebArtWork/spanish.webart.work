@@ -1,0 +1,52 @@
+{
+	"n": 60,
+	"slug": "060-por-or-para",
+	"title": {
+		"en": "Por or para",
+		"ua": "Por чи para"
+	},
+	"short": {
+		"en": "Por and para can both be translated by «для», «за» or «через», but they look in different directions. Por speaks about the cause, the way or an exchange: Gracias por la ayuda (thanks for the help), Paseo por el parque (I walk through the park). Para speaks about the goal, the receiver or a deadline: Estudio para aprobar (I study in order to pass), Es para ti (it is for you).",
+		"ua": "Por і para можна перекласти словами «для», «за» чи «через», але вони дивляться в різні боки. Por говорить про причину, шлях або обмін: «Gracias por la ayuda» (дякую за допомогу), «Paseo por el parque» (я гуляю парком). Para говорить про мету, адресата чи строк: «Estudio para aprobar» (я вчуся, щоб скласти), «Es para ti» (це для тебе)."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Both prepositions are very frequent, and one Ukrainian word often matches both, so translating word by word leads to mistakes. Choosing por or para is one of the most common gaps in use of Spanish tasks.",
+			"rules": "Por looks back or through: why something happens, which way it goes, what is given in return. Para looks forward: what something is meant for, who receives it, where someone is heading, by what time it must be ready. Compare: Trabajo por mi familia (my family is the reason that moves me) and Trabajo para una empresa pequeña (I work for a small company, it is my employer).",
+			"method": "Por: cause (No salimos por la lluvia, we don’t go out because of the rain); route or place passed (Pasamos por el centro, we pass through the center); approximate place (¿Hay un banco por aquí?, is there a bank around here?); exchange and price (Lo compré por diez euros, I bought it for ten euros); means (Hablamos por teléfono, we talk by phone); part of the day (por la mañana, in the morning); frequency (dos veces por semana, twice a week). Para: purpose before an infinitive (para aprender, in order to learn); receiver (un regalo para mamá, a present for mum); direction (Salgo para Madrid, I am leaving for Madrid); deadline (para el lunes, by Monday); opinion (Para mí es difícil, for me it is difficult). Set phrases: por favor (please), por fin (at last), por ejemplo (for example), por eso (that is why), para siempre (forever).",
+			"example": "Ask a question about the words after the gap. If the answer is why? through where? in exchange for what? by what means?, choose por. If it is what for? for whom? where to? by when?, choose para. Before an infinitive that names a goal use para. After gracias and perdón use por. When the sentence has a time limit for homework or a task, use para.",
+			"mistakes": "Task: fill in the gaps: \"Voy a la tienda ___ comprar fruta y paso ___ el parque.\" Solution: comprar fruta is the goal of going, so para. The park is on the way, so por. Answer: Voy a la tienda para comprar fruta y paso por el parque (I go to the shop to buy fruit and pass through the park). Try it: \"Este libro es ___ Olha; lo he cambiado ___ un cómic.\" (Answer: para, por.)",
+			"practice": "Do not say Gracias para: thanks are always given por something. Price and exchange take por: pagar cinco euros por una entrada (to pay five euros for a ticket). Do not confuse por qué (why?), porque (because) and para qué (for what purpose?). Duration is usually expressed without a preposition or with durante: Viví dos años en Odesa (I lived in Odesa for two years). Longer lists of set phrases are learned separately; here we only name the most common ones.",
+			"related": "Cause, result, purpose and contrast (#183); Verbs with prepositions: pensar en, soñar con (#232); Travel and transport (#205)"
+		},
+		"ua": {
+			"idea": "Обидва прийменники дуже часті, а одне українське слово нерідко відповідає обом, тож дослівний переклад веде до помилок. Вибір por чи para є одним із найпоширеніших пропусків у завданнях на використання мови.",
+			"rules": "Por дивиться назад або крізь: чому щось відбувається, яким шляхом, що дають натомість. Para дивиться вперед: для чого щось призначене, хто це отримає, куди прямують, до якого часу має бути готове. Порівняйте: «Trabajo por mi familia» (мене спонукає родина, це причина) та «Trabajo para una empresa pequeña» (я працюю на невелику фірму, це мій роботодавець).",
+			"method": "Por: причина («No salimos por la lluvia», ми не виходимо через дощ); шлях («Pasamos por el centro», ми проходимо через центр); приблизне місце («¿Hay un banco por aquí?», чи є тут поблизу банк?); обмін і ціна («Lo compré por diez euros», я купив це за десять євро); засіб («Hablamos por teléfono», ми говоримо телефоном); частина доби (por la mañana, уранці); повторюваність (dos veces por semana, двічі на тиждень). Para: мета перед інфінітивом (para aprender, щоб навчитися); адресат (un regalo para mamá, подарунок для мами); напрямок («Salgo para Madrid», я вирушаю до Мадрида); строк (para el lunes, до понеділка); думка («Para mí es difícil», як на мене, це важко). Сталі вислови: por favor (будь ласка), por fin (нарешті), por ejemplo (наприклад), por eso (тому), para siempre (назавжди).",
+			"example": "Поставте запитання до слів після пропуску. Якщо це «чому? через що пролягає шлях? в обмін на що? яким засобом?», беріть por. Якщо «навіщо? для кого? куди? до коли?», беріть para. Перед інфінітивом, що називає мету, ставте para. Після gracias (дякую) та perdón (вибач) ставте por. Коли в реченні названо строк для домашнього завдання чи роботи, потрібне para.",
+			"mistakes": "Завдання: заповніть пропуски: «Voy a la tienda ___ comprar fruta y paso ___ el parque». Розв’язання: comprar fruta (купити фрукти) є метою, тому para. Парк лежить на шляху, тому por. Відповідь: «Voy a la tienda para comprar fruta y paso por el parque» (я йду до крамниці купити фрукти й проходжу через парк). Спробуйте самі: «Este libro es ___ Olha; lo he cambiado ___ un cómic» (ця книжка для Ольги, я виміняв її за комікс). (Відповідь: para, por.)",
+			"practice": "Не кажіть «Gracias para»: дякують завжди «por» щось. Ціна й обмін потребують por: «pagar cinco euros por una entrada» (заплатити п’ять євро за квиток). Не плутайте por qué (чому?), porque (тому що) та para qué (з якою метою?). Тривалість зазвичай передають без прийменника або зі словом durante: «Viví dos años en Odesa» (я жив в Одесі два роки). Довші переліки сталих висловів вивчають окремо, тут названо лише найуживаніші.",
+			"related": "Причина, наслідок, мета, допуст (#183); Дієслова з прийменниками: pensar en, soñar con (#232); Подорожі та транспорт (#205)"
+		}
+	}
+}

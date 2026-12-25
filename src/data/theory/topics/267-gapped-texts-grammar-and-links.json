@@ -1,0 +1,52 @@
+{
+	"n": 267,
+	"slug": "267-gapped-texts-grammar-and-links",
+	"title": {
+		"en": "Gapped texts: grammar and links",
+		"ua": "Пропуски в тексті: граматика і зв’язок речень"
+	},
+	"short": {
+		"en": "In this task words or parts of sentences are missing from a text. Grammar and links tell you what fits. Look to the left and to the right of the gap: what form is needed, what is the gender and number, how are the two ideas connected? In «Quería salir, ___ llovía mucho» the second idea goes against the first, so the word is pero. Then read the whole sentence again.",
+		"ua": "У цьому завданні з тексту пропущено слова чи частини речень. Підказують граматика та зв’язки. Дивіться ліворуч і праворуч від пропуску: яка потрібна форма, який рід і число, як пов’язані дві думки? У реченні «Quería salir, ___ llovía mucho» друга думка заперечує першу, тож потрібне «pero». Наприкінці ще раз перечитайте все речення цілком."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The НМТ checks the use of Spanish with texts that have gaps. Here grammar works inside a story, not in separate sentences. The same attention to links makes your own emails and compositions easier to follow.",
+			"rules": "A gap is never alone. The words around it limit the choice. An article or an adjective shows gender and number (la ciudad antigua). A preposition asks for a noun or an infinitive (sin decir nada). A subject fixes the person of the verb. A connector shows the relation between ideas, and a pronoun points back to a word that was already named. So first think what form the sentence needs, and only then look at the options.",
+			"method": "el hueco (gap); el conector (connector); la oración (sentence). Cause: porque, como (at the start). Result: así que, por eso. Contrast: pero, sin embargo, aunque. Purpose: para + infinitive, para que + Presente de Subjuntivo. Time: cuando, mientras, después de. Order of words: an unstressed pronoun stands before the conjugated verb (me lo dijo), with an infinitive it may be joined to it (voy a decírtelo), and after no it stays before the verb (no lo sé). Relative words: que, donde, cuyo.",
+			"example": "1) Read the whole text once without filling anything. 2) Say what kind of word the gap needs: verb, connector, pronoun, preposition or a whole clause. 3) Underline clues: time words, gender, number, the preposition before or after. 4) Think how the ideas are linked. 5) Test each option in the sentence. 6) Read the finished text again and check that the story makes sense. If the options differ only in tense, compare with the action already told: is it a background, a single event or something that happened even earlier?",
+			"mistakes": "Text: «Mi abuela tiene un huerto en ___ cultiva tomates.» Options: quien, el que, donde de. Step 1: the gap follows the preposition en and stands for huerto, a place. Step 2: quien refers only to people, and «donde de» is impossible after en. Answer: el que, «un huerto en el que cultiva tomates» (a vegetable garden in which she grows tomatoes). Note that en que or donde are also common here, so judge only the options that are given. Try it: «Estaba cansado, ___ me acosté pronto» (porque, así que, aunque). (Answer: así que.)",
+			"practice": "Students read only up to the gap, although the clue often comes after it. They choose a connector by one word and do not check the logic: porque gives a cause, así que gives a result. They forget that para que needs the subjunctive and that sin embargo is separated by commas. Gender mistakes happen with words such as el problema, el mapa and la mano. In sentence gaps check the pronouns and tenses of both neighboring sentences. Do not rely only on your ear: check the agreement of subject and verb and the preposition of the verb.",
+			"related": "Cause, result, purpose and contrast (#183); Indicative or subjunctive in clauses (#137); Object pronouns: lo, la, le, se (#18); Pretérito Imperfecto or Perfecto Simple (#103)"
+		},
+		"ua": {
+			"idea": "НМТ перевіряє використання іспанської мови на текстах із пропусками. Тут граматика працює всередині розповіді, а не в окремих реченнях. Та сама увага до зв’язків робить ваші листи й твори зрозумілішими.",
+			"rules": "Пропуск ніколи не стоїть сам по собі. Слова навколо обмежують вибір. Артикль чи прикметник показує рід і число («la ciudad antigua»). Прийменник вимагає іменника або інфінітива («sin decir nada»). Підмет визначає особу дієслова. Сполучник чи слово-зв’язка показує відношення між думками, а займенник відсилає до вже названого слова. Тому корисно спершу подумати, яку форму вимагає саме речення, і лише потім дивитися на варіанти відповіді.",
+			"method": "el hueco (пропуск); el conector (слово-зв’язка); la oración (речення). Причина: «porque», «como» (на початку). Наслідок: «así que», «por eso». Протиставлення та допуст: «pero», «sin embargo», «aunque». Мета: «para» + інфінітив, «para que» + Presente de Subjuntivo (теперішній час умовного способу). Час: «cuando», «mientras», «después de». Порядок слів: ненаголошений займенник стоїть перед особовою формою дієслова («me lo dijo»), з інфінітивом його можна писати разом («voy a decírtelo»), а після «no» він лишається перед дієсловом («no lo sé»). Відносні слова: «que», «donde», «cuyo».",
+			"example": "1) Прочитайте весь текст, нічого не заповнюючи. 2) Визначте, яке слово потрібне: дієслово, сполучник, займенник, прийменник чи ціле підрядне речення. 3) Підкресліть підказки: слова часу, рід, число, прийменник перед пропуском чи після нього. 4) Подумайте, як пов’язані думки. 5) Приміряйте кожен варіант. 6) Перечитайте готовий текст і перевірте, чи зрозуміла розповідь. Якщо варіанти відрізняються лише часом, знайдіть дію, про яку вже сказано, і порівняйте: це тло, окрема подія чи подія, що відбулася ще раніше.",
+			"mistakes": "Текст: «Mi abuela tiene un huerto en ___ cultiva tomates.» Варіанти: «quien», «el que», «donde de». Крок 1: пропуск стоїть після прийменника «en» і замінює слово «huerto», тобто місце. Крок 2: «quien» говорить лише про людей, «donde de» після «en» неможливе. Відповідь: el que, «un huerto en el que cultiva tomates» (город, на якому вирощує помідори). Зверніть увагу: в таких реченнях часто кажуть і «en que» або «donde», тож у завданні перевіряйте лише наведені варіанти. Спробуйте самі: «Estaba cansado, ___ me acosté pronto» (porque, así que, aunque). (Відповідь: así que.)",
+			"practice": "Учні читають лише до пропуску, хоча підказка часто стоїть після нього. Вибирають слово-зв’язку за одним словом і не перевіряють логіку: «porque» називає причину, а «así que» наслідок. Забувають, що «para que» вимагає Subjuntivo, а «sin embargo» відокремлюють комами. Помилки з родом трапляються зі словами «el problema», «el mapa», «la mano». Якщо пропущено цілу частину речення, перевірте займенники й часи в сусідніх реченнях. Не покладайтеся лише на слух: перевірте узгодження підмета з дієсловом і прийменника з дієсловом.",
+			"related": "Причина, наслідок, мета, допуст (#183); Indicativo чи Subjuntivo в підрядних реченнях (#137); Займенники-додатки: lo, la, le, se (#18); Pretérito Imperfecto чи Perfecto Simple (#103)"
+		}
+	}
+}

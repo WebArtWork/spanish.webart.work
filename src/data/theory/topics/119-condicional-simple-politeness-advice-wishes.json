@@ -1,0 +1,52 @@
+{
+	"n": 119,
+	"slug": "119-condicional-simple-politeness-advice-wishes",
+	"title": {
+		"en": "Condicional Simple: politeness, advice, wishes",
+		"ua": "Condicional Simple: ввічливість, порада, бажання"
+	},
+	"short": {
+		"en": "The Condicional Simple often matches the English «would». It is built from the whole infinitive and the endings ía, ías, ía, íamos, íais, ían: hablaría, comería, viviría. Spanish uses it to ask politely, to give advice and to express a wish: ¿Podrías ayudarme? (could you help me?), Deberías descansar (you should rest), Me gustaría viajar (I would like to travel).",
+		"ua": "Condicional Simple часто відповідає українській частці «би». Його утворюють із повного інфінітива та закінчень ía, ías, ía, íamos, íais, ían: hablaría, comería, viviría. Ним іспанці ввічливо просять, радять і висловлюють бажання: «¿Podrías ayudarme?» (ти не міг би мені допомогти?), «Deberías descansar» (тобі варто було б відпочити), «Me gustaría viajar» (я хотів би подорожувати)."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "A direct command or «quiero» can sound rude in a shop, a café or a message to a teacher. The Condicional Simple makes a request softer. It also lets you give advice without ordering anyone and talk about what you would like to do. Such sentences are frequent in everyday dialogs and in exam texts.",
+			"rules": "The Condicional Simple (conditional) takes the whole infinitive and adds the same endings for all three groups: ía, ías, ía, íamos, íais, ían. From estudiar we get estudiaría, from beber bebería, from abrir abriría. The forms for yo and for él, ella, usted are the same, so the context or a pronoun shows who is meant. For example, Yo comería una manzana means «I would eat an apple», and Él comería una manzana means «he would eat an apple».",
+			"method": "The irregular stems are the same as in the Futuro Simple: tener (tendría), poner (pondría), venir (vendría), salir (saldría), poder (podría), saber (sabría), querer (querría), hacer (haría), decir (diría), haber (habría). The conditional of hay is habría. Useful phrases: ¿Podrías…? (could you), ¿Le importaría…? (would you mind), Me gustaría (I would like), Deberías (you should), Yo que tú or Yo en tu lugar (if I were you), Podríamos (we could).",
+			"example": "Ask what the speaker wants. For a polite request use poder or importar: ¿Podría abrir la ventana? For advice use deber, or start with Yo en tu lugar and continue in the first person: Yo en tu lugar, estudiaría un poco cada día. For a wish use gustar or encantar with a pronoun: Me encantaría conocer Granada (I would love to see Granada). The verb agrees with the thing liked, so with an infinitive it stays singular. Choose tú or usted forms according to the person you speak to.",
+			"mistakes": "Task: make the request polite: «Ayúdame con los deberes». Solution: we need a question with poder in the Condicional Simple. The friend is tú, so the form is podrías. The pronoun me can stand after the infinitive: ¿Podrías ayudarme con los deberes, por favor? Try it: give advice to a friend who is tired, using deber and dormir más. (Answer: Deberías dormir más.)",
+			"practice": "Do not mix the conditional with the Pretérito Imperfecto: comía means «I used to eat», comería means «I would eat». The conditional always keeps the infinitive or the special stem before the ending. Do not write «hacería» or «ponería»: the forms are haría and pondría. With gustar the person is shown by the pronoun: A Marta le gustaría bailar, not «Marta gustaría bailar». Every form carries an accent on the í. Sentences with a condition after si are a separate topic and are not covered here. To order ice cream politely in a café, you can say Querría un helado or Me gustaría un helado.",
+			"related": "Futuro Simple and ir a (#116); Gustar, encantar, doler (#89); Si clauses: real and unreal conditions (#142)"
+		},
+		"ua": {
+			"idea": "Прямий наказ або «quiero» можуть звучати грубо в крамниці, кав’ярні чи повідомленні вчителеві. Condicional Simple пом’якшує прохання. Він також дає змогу порадити, не наказуючи, і розповісти, чого б вам хотілося. Такі речення часто трапляються в повсякденних діалогах та екзаменаційних текстах.",
+			"rules": "У Condicional Simple (умовний спосіб) беруть повний інфінітив і додають однакові для всіх трьох груп закінчення: ía, ías, ía, íamos, íais, ían. Від estudiar буде estudiaría, від beber bebería, від abrir abriría. Українською умовний спосіб утворюють часткою «би» з формою минулого часу, а іспанською змінюється саме дієслово. Форми для yo та для él, ella, usted однакові, тому особу показує контекст або займенник. Наприклад, «Yo comería una manzana» означає «я б з’їв яблуко», а «Él comería una manzana» означає «він з’їв би яблуко».",
+			"method": "Особливі основи такі самі, як у Futuro Simple: tener (tendría), poner (pondría), venir (vendría), salir (saldría), poder (podría), saber (sabría), querer (querría), hacer (haría), decir (diría), haber (habría). Від hay буде habría. Корисні вислови: «¿Podrías…?» (чи не міг би ти), «¿Le importaría…?» (ви не заперечували б), «Me gustaría» (я хотів би), «Deberías» (тобі слід було б), «Yo que tú» або «Yo en tu lugar» (на твоєму місці), «Podríamos» (ми могли б).",
+			"example": "Подумайте, чого хоче мовець. Для ввічливого прохання беріть poder або importar: «¿Podría abrir la ventana?» (чи не могли б ви відчинити вікно?). Для поради беріть deber або почніть зі слів «Yo en tu lugar» і продовжте в першій особі: «Yo en tu lugar, estudiaría un poco cada día» (на твоєму місці я б учився потроху щодня). Для бажання беріть gustar чи encantar із займенником: «Me encantaría conocer Granada» (я дуже хотів би побачити Гранаду). Дієслово узгоджується з тим, що подобається, тож з інфінітивом воно стоїть в однині. Форму tú чи usted обирайте залежно від співрозмовника.",
+			"mistakes": "Завдання: зробіть прохання ввічливим: «Ayúdame con los deberes» (допоможи мені з домашнім завданням). Розв’язання: потрібне запитання з poder у Condicional Simple. До друга звертаємося на tú, тому форма podrías. Займенник me можна приєднати до інфінітива: «¿Podrías ayudarme con los deberes, por favor?». Спробуйте самі: порадьте втомленому другові більше спати, вживши deber і dormir más. (Відповідь: Deberías dormir más.)",
+			"practice": "Не плутайте Condicional з Pretérito Imperfecto: comía означає «я їв (зазвичай)», а comería означає «я з’їв би». У Condicional перед закінченням завжди стоїть інфінітив або особлива основа. Не пишіть «hacería» чи «ponería»: правильно haría та pondría. З gustar особу показує займенник: «A Marta le gustaría bailar» (Марта хотіла б танцювати), а не «Marta gustaría bailar», як можна подумати через українське «Марта хотіла б». У кожній формі над í стоїть знак наголосу. Речення з умовою після si є окремою темою і тут не розглядаються. Українське «я б хотів морозиво» в кав’ярні зручно передати як «Querría un helado» або «Me gustaría un helado».",
+			"related": "Futuro Simple та ir a (#116); Gustar, encantar, doler: мені подобається (#89); Речення з si: реальна й уявна умова (#142)"
+		}
+	}
+}

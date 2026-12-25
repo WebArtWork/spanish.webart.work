@@ -1,0 +1,52 @@
+{
+	"n": 183,
+	"slug": "183-cause-result-purpose-and-contrast",
+	"title": {
+		"en": "Cause, result, purpose and contrast",
+		"ua": "Причина, наслідок, мета, допуст"
+	},
+	"short": {
+		"en": "Linking words show how two ideas are connected. Porque and como give a cause, por eso and así que give a result, para and para que give a purpose, aunque and sin embargo show a contrast. The choice of the word changes the meaning of the whole sentence. No salgo porque llueve (I am not going out because it is raining). Llueve, así que no salgo (it is raining, so I am not going out).",
+		"ua": "Сполучні слова показують, як пов’язані дві думки. Porque і como називають причину, por eso та así que наслідок, para і para que мету, aunque та sin embargo протиставлення. Від вибору слова залежить зміст усього речення. «No salgo porque llueve» (я не виходжу, бо дощить). «Llueve, así que no salgo» (дощить, тому я не виходжу)."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Linking words turn short sentences into a clear story. Gap tasks often give four of them, and only the right meaning and the right place in the sentence help you choose. A reader who misses aunque or sin embargo may understand a text the wrong way round.",
+			"rules": "Each link names a relation. A cause answers «why», a result says what follows, a purpose answers «what for», and a contrast shows that something happens against expectation. The same facts can be joined in different ways: Estoy cansado porque he corrido (I am tired because I have run) and He corrido, así que estoy cansado (I have run, so I am tired).",
+			"method": "Cause: porque stands after the main part: Me abrigo porque hace frío. Como with the meaning «as, since» usually begins the sentence: Como hace frío, me abrigo. Por + noun or infinitive: Gracias por venir. Result: por eso (that is why) and así que (so): Perdí el tren, así que llegué tarde. Purpose: para + infinitive when both actions have the same subject: Ahorro para comprar una guitarra (I save to buy a guitar). Para que + Subjuntivo when the subjects differ: Te llamo para que lo sepas. Contrast: aunque (although) with the Indicativo for known facts: Aunque llueve, salimos. Sin embargo (however) usually links two sentences and is followed by a comma: Estudió mucho. Sin embargo, no aprobó. Pero means «but».",
+			"example": "First find the two ideas and ask how the second is connected to the first: why, so what, what for or despite what. Then look at the form after the gap: an infinitive suggests para or por, a verb in a finite form suggests porque, aunque or así que. Then look at the place: a cause at the very beginning is usually como. A comma after the gap at the start of a sentence often points to sin embargo.",
+			"mistakes": "Task: choose: ___ no tenía dinero, no fui al concierto (Porque, Como, Por eso, Sin embargo). Solution: the first part explains why the person did not go, and it opens the sentence, so we need como. Por eso and sin embargo would need an idea before them. Answer: Como. Try it: Tengo sueño, ___ me voy a la cama (porque, así que, para). (Answer: así que.)",
+			"practice": "Porque (because) is one word without an accent mark, ¿Por qué? (why?) is two words with one. Do not begin a sentence with como and then use it in the middle with the same meaning of cause. Do not say para que before an infinitive: Estudio para aprobar. Ukrainian «тому що» and «тому» are different: porque introduces the cause, por eso introduces the result. Aunque may also take the Subjuntivo with a different meaning, but this lesson does not treat those forms.",
+			"related": "Por or para (#60); Indicative or subjunctive in clauses (#137); Gapped texts: grammar and links (#267)"
+		},
+		"ua": {
+			"idea": "Сполучні слова перетворюють короткі речення на зрозумілу розповідь. У завданнях з пропусками часто дають чотири такі слова, і вибрати допомагають лише значення та місце в реченні. Хто не помітить aunque чи sin embargo, може зрозуміти текст навпаки.",
+			"rules": "Кожне слово називає певний зв’язок. Причина відповідає на запитання «чому», наслідок показує, що з цього випливає, мета відповідає «навіщо», а протиставлення означає, що щось відбувається всупереч очікуванню. Ті самі факти можна поєднати по-різному: «Estoy cansado porque he corrido» (я втомився, бо бігав) та «He corrido, así que estoy cansado» (я бігав, тому втомився).",
+			"method": "Причина: porque стоїть після головної частини: «Me abrigo porque hace frío» (я тепло вдягаюся, бо холодно). Como зі значенням «оскільки, через те що» зазвичай починає речення: «Como hace frío, me abrigo». Por + іменник або інфінітив: «Gracias por venir» (дякую, що прийшли). Наслідок: por eso (тому) та así que (тож): «Perdí el tren, así que llegué tarde» (я пропустив поїзд, тож запізнився). Мета: para + інфінітив, коли обидві дії виконує той самий підмет: «Ahorro para comprar una guitarra» (відкладаю, щоб купити гітару). Para que + Subjuntivo, коли підмети різні: «Te llamo para que lo sepas» (телефоную, щоб ти знав). Допуст: aunque (хоча) з Indicativo для відомих фактів: «Aunque llueve, salimos» (хоч дощить, ми виходимо). Sin embargo (проте) зазвичай пов’язує два речення, після нього ставлять кому: «Estudió mucho. Sin embargo, no aprobó» (він багато вчився. Проте не склав). Pero означає «але».",
+			"example": "Спочатку знайдіть дві думки й запитайте, як друга пов’язана з першою: чому, що з цього, навіщо чи всупереч чому. Потім подивіться на форму після пропуску: інфінітив підказує para або por, особова форма дієслова підказує porque, aunque або así que. Далі зверніть увагу на місце: причина на самому початку речення зазвичай приєднується словом como. Кома після пропуску на початку речення часто вказує на sin embargo.",
+			"mistakes": "Завдання: виберіть: «___ no tenía dinero, no fui al concierto» (Porque, Como, Por eso, Sin embargo). Розв’язання: перша частина пояснює, чому людина не пішла, і починає речення, тому потрібне como. Перед por eso та sin embargo мала б стояти якась думка. Відповідь: Como. Спробуйте самі: «Tengo sueño, ___ me voy a la cama» (porque, así que, para). (Відповідь: así que.)",
+			"practice": "Porque (тому що) пишуть разом і без наголосу, а ¿Por qué? (чому?) окремо і з наголосом. Como зі значенням причини не переносьте в середину речення: там уживайте porque. Не кажіть para que перед інфінітивом: «Estudio para aprobar» (вчуся, щоб скласти). Українські «тому що» і «тому» різні: porque вводить причину, а por eso наслідок. Aunque буває й із Subjuntivo з іншим відтінком значення, але ці форми тут не розглядаються.",
+			"related": "Por чи para (#60); Indicativo чи Subjuntivo в підрядних реченнях (#137); Пропуски в тексті: граматика і зв’язок речень (#267)"
+		}
+	}
+}

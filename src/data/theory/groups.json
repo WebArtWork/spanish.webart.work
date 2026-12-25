@@ -1,0 +1,114 @@
+[
+	{
+		"id": "nouns-and-articles",
+		"label": "Nouns and articles",
+		"labelUa": "Іменник і артикль",
+		"from": 1,
+		"to": 16
+	},
+	{
+		"id": "pronouns",
+		"label": "Pronouns",
+		"labelUa": "Займенники",
+		"from": 17,
+		"to": 36
+	},
+	{
+		"id": "adjectives-and-adverbs",
+		"label": "Adjectives and adverbs",
+		"labelUa": "Прикметник і прислівник",
+		"from": 37,
+		"to": 50
+	},
+	{
+		"id": "prepositions",
+		"label": "Prepositions",
+		"labelUa": "Прийменник",
+		"from": 59,
+		"to": 70
+	},
+	{
+		"id": "the-present-ser-and-estar",
+		"label": "The present, ser and estar",
+		"labelUa": "Теперішній час, ser і estar",
+		"from": 81,
+		"to": 96
+	},
+	{
+		"id": "past-tenses",
+		"label": "Past tenses",
+		"labelUa": "Минулі часи",
+		"from": 97,
+		"to": 114
+	},
+	{
+		"id": "the-future-and-the-conditional",
+		"label": "The future and the conditional",
+		"labelUa": "Майбутній час і Condicional",
+		"from": 115,
+		"to": 124
+	},
+	{
+		"id": "the-imperative",
+		"label": "The imperative",
+		"labelUa": "Наказовий спосіб",
+		"from": 125,
+		"to": 132
+	},
+	{
+		"id": "the-subjunctive-and-conditions",
+		"label": "The subjunctive and conditions",
+		"labelUa": "Subjuntivo та умовні речення",
+		"from": 133,
+		"to": 152
+	},
+	{
+		"id": "verbal-periphrases-and-non-personal-forms",
+		"label": "Verbal periphrases and non-personal forms",
+		"labelUa": "Дієслівні перифрази та неособові форми",
+		"from": 153,
+		"to": 166
+	},
+	{
+		"id": "passive-and-se",
+		"label": "Passive and se",
+		"labelUa": "Пасивний стан і se",
+		"from": 167,
+		"to": 174
+	},
+	{
+		"id": "reported-speech-clauses-and-linking-words",
+		"label": "Reported speech, clauses and linking words",
+		"labelUa": "Непряма мова, підрядні речення та слова-зв’язки",
+		"from": 175,
+		"to": 190
+	},
+	{
+		"id": "vocabulary-by-theme",
+		"label": "Vocabulary by theme",
+		"labelUa": "Лексика за темами",
+		"from": 191,
+		"to": 218
+	},
+	{
+		"id": "verbs-with-prepositions-set-phrases-confusing-words",
+		"label": "Verbs with prepositions, set phrases, confusing words",
+		"labelUa": "Керування дієслів, сталі вислови, слова, які легко сплутати",
+		"from": 231,
+		"to": 244
+	},
+	{
+		"id": "reading-strategies-and-text-types",
+		"label": "Reading strategies and text types",
+		"labelUa": "Стратегії читання та типи текстів",
+		"from": 253,
+		"to": 264
+	},
+	{
+		"id": "tasks-with-gaps",
+		"label": "Tasks with gaps",
+		"labelUa": "Завдання з пропусками",
+		"from": 265,
+		"to": 274
+	}
+]

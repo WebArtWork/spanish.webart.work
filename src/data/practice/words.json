@@ -1,0 +1,962 @@
+[
+	{
+		"id": "w195-1",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "los padres",
+		"translation": "батьки",
+		"example": "Mis *padres* son mi madre, Olena, y mi padre, Petro."
+	},
+	{
+		"id": "w195-2",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "los abuelos",
+		"translation": "дідусь і бабуся",
+		"example": "Los padres de mi madre son mis *abuelos*."
+	},
+	{
+		"id": "w195-3",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "el primo, los primos",
+		"translation": "двоюрідний брат",
+		"example": "El hijo de mi tío es mi *primo*."
+	},
+	{
+		"id": "w195-4",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "el sobrino, los sobrinos",
+		"translation": "племінник",
+		"example": "El hijo de mi hermana es mi *sobrino*."
+	},
+	{
+		"id": "w195-5",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "el hijo único, los hijos únicos",
+		"translation": "єдиний син у сім’ї",
+		"example": "No tiene hermanos: es *hijo único*."
+	},
+	{
+		"id": "w195-6",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "amable",
+		"translation": "люб’язний",
+		"example": "El vecino es muy *amable*: siempre nos abre la puerta y saluda con cariño."
+	},
+	{
+		"id": "w195-7",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "alegre",
+		"translation": "веселий",
+		"example": "Carmen siempre está riendo y cantando, es muy *alegre*."
+	},
+	{
+		"id": "w195-8",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "tímido, tímida",
+		"translation": "сором’язливий",
+		"example": "Es tan *tímida* que se pone roja cuando le habla un desconocido."
+	},
+	{
+		"id": "w195-9",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "generoso, generosa",
+		"translation": "щедрий",
+		"example": "Mi tío es muy *generoso*: siempre invita a todos y regala sus cosas."
+	},
+	{
+		"id": "w195-10",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "tacaño, tacaña",
+		"translation": "скупий",
+		"example": "Es tan *tacaño* que nunca gasta ni un euro en los demás."
+	},
+	{
+		"id": "w195-11",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "trabajador, trabajadora",
+		"translation": "працьовитий",
+		"example": "Mi madre es muy *trabajadora*: no para en todo el día."
+	},
+	{
+		"id": "w195-12",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "perezoso, perezosa",
+		"translation": "ледачий",
+		"example": "Es tan *perezoso* que no quiere ni levantarse del sofá."
+	},
+	{
+		"id": "w195-13",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "sincero, sincera",
+		"translation": "щирий, чесний на слові",
+		"example": "Sé *sincero* y dime lo que piensas de verdad, sin mentiras."
+	},
+	{
+		"id": "w195-14",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "egoísta",
+		"translation": "егоїстичний",
+		"example": "Es un *egoísta*: solo piensa en sí mismo."
+	},
+	{
+		"id": "w195-15",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "terco, terca",
+		"translation": "упертий",
+		"example": "Es muy *terco*: nunca cambia de opinión aunque no tenga razón."
+	},
+	{
+		"id": "w195-16",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "llevarse bien",
+		"translation": "добре ладнати",
+		"example": "Los dos hermanos van a *llevarse bien* si dejan de pelearse."
+	},
+	{
+		"id": "w195-17",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "parecerse",
+		"translation": "бути схожим",
+		"example": "Vas a *parecerte* a tu padre: tienes sus mismos ojos."
+	},
+	{
+		"id": "w195-18",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "confiar",
+		"translation": "довіряти",
+		"example": "Puedes *confiar* en mí: no le contaré tu secreto a nadie."
+	},
+	{
+		"id": "w195-19",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "apoyar",
+		"translation": "підтримувати",
+		"example": "Mi familia me va a *apoyar* en los momentos difíciles."
+	},
+	{
+		"id": "w195-20",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "discutir",
+		"translation": "сперечатися",
+		"example": "No quiero *discutir* contigo otra vez, ya hemos gritado bastante."
+	},
+	{
+		"id": "w195-21",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "pedir perdón",
+		"translation": "просити вибачення",
+		"example": "Has roto su móvil, tienes que *pedir perdón*."
+	},
+	{
+		"id": "w195-22",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "hacer las paces",
+		"translation": "помиритися",
+		"example": "Después de la pelea, decidieron *hacer las paces* y darse un abrazo."
+	},
+	{
+		"id": "w195-23",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "la amistad, las amistades",
+		"translation": "дружба",
+		"example": "Nuestra *amistad* empezó en primaria: somos amigos desde entonces."
+	},
+	{
+		"id": "w195-24",
+		"theory": 195,
+		"group": "vocabulary-by-theme",
+		"word": "llevar gafas",
+		"translation": "носити окуляри",
+		"example": "Como no veo bien de lejos, tengo que *llevar gafas*."
+	},
+	{
+		"id": "w197-1",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "la salud",
+		"translation": "здоров’я",
+		"example": "Fumar es muy malo para la *salud*."
+	},
+	{
+		"id": "w197-2",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "sano, sana",
+		"translation": "здоровий, корисний для здоров’я",
+		"example": "Comer fruta es muy *sano*."
+	},
+	{
+		"id": "w197-3",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "la verdura, las verduras",
+		"translation": "овочі",
+		"example": "La zanahoria y la cebolla son *verduras*."
+	},
+	{
+		"id": "w197-4",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "las legumbres",
+		"translation": "бобові",
+		"example": "Las lentejas y los garbanzos son *legumbres*."
+	},
+	{
+		"id": "w197-5",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "el pescado",
+		"translation": "риба як страва",
+		"example": "Hoy no quiero carne, prefiero *pescado*: merluza o salmón."
+	},
+	{
+		"id": "w197-6",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "desayunar",
+		"translation": "снідати",
+		"example": "Me levanto a las siete y voy a *desayunar* antes de salir."
+	},
+	{
+		"id": "w197-7",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "merendar",
+		"translation": "їсти підвечірок",
+		"example": "A las cinco de la tarde los niños van a *merendar* un bocadillo."
+	},
+	{
+		"id": "w197-8",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "cenar",
+		"translation": "вечеряти",
+		"example": "Por la noche vamos a *cenar* a las nueve."
+	},
+	{
+		"id": "w197-9",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "entrenar",
+		"translation": "тренуватися",
+		"example": "El equipo tiene que *entrenar* mucho antes de la final."
+	},
+	{
+		"id": "w197-10",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "el entrenador, los entrenadores",
+		"translation": "тренер",
+		"example": "El *entrenador* explica a los jugadores cómo mejorar."
+	},
+	{
+		"id": "w197-11",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "el partido, los partidos",
+		"translation": "матч",
+		"example": "El *partido* de fútbol terminó dos a uno."
+	},
+	{
+		"id": "w197-12",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "el equipo, los equipos",
+		"translation": "команда",
+		"example": "En nuestro *equipo* de baloncesto somos doce jugadores."
+	},
+	{
+		"id": "w197-13",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "nadar",
+		"translation": "плавати",
+		"example": "En la piscina aprendí a *nadar*."
+	},
+	{
+		"id": "w197-14",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "correr",
+		"translation": "бігати",
+		"example": "Para coger el autobús tuve que *correr* muy rápido."
+	},
+	{
+		"id": "w197-15",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "la fiebre",
+		"translation": "жар, температура",
+		"example": "El termómetro marca 39 grados: tienes *fiebre*."
+	},
+	{
+		"id": "w197-16",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "la tos",
+		"translation": "кашель",
+		"example": "El jarabe es para la *tos*."
+	},
+	{
+		"id": "w197-17",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "doler",
+		"translation": "боліти",
+		"example": "La muela empieza a *doler* cuando como algo frío."
+	},
+	{
+		"id": "w197-18",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "estar resfriado",
+		"translation": "бути застудженим",
+		"example": "No paro de estornudar, creo que voy a *estar resfriado* toda la semana."
+	},
+	{
+		"id": "w197-19",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "pedir cita",
+		"translation": "записатися на прийом",
+		"example": "Voy a llamar al centro de salud para *pedir cita* con la médica."
+	},
+	{
+		"id": "w197-20",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "la receta, las recetas",
+		"translation": "лікарський рецепт",
+		"example": "Sin la *receta* del médico no te venden este antibiótico."
+	},
+	{
+		"id": "w197-21",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "la farmacia, las farmacias",
+		"translation": "аптека",
+		"example": "Las medicinas se compran en la *farmacia*."
+	},
+	{
+		"id": "w197-22",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "la pastilla, las pastillas",
+		"translation": "таблетка",
+		"example": "Toma una *pastilla* con un vaso de agua."
+	},
+	{
+		"id": "w197-23",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "el jarabe, los jarabes",
+		"translation": "лікувальний сироп",
+		"example": "El niño toma una cucharada de *jarabe* para la tos."
+	},
+	{
+		"id": "w197-24",
+		"theory": 197,
+		"group": "vocabulary-by-theme",
+		"word": "descansar",
+		"translation": "відпочивати",
+		"example": "Después de tanto trabajo necesitas *descansar* un rato en el sofá."
+	},
+	{
+		"id": "w200-1",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "el instituto, los institutos",
+		"translation": "середня школа (ліцей)",
+		"example": "Después del colegio, los alumnos de doce años pasan al *instituto*."
+	},
+	{
+		"id": "w200-2",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "la asignatura, las asignaturas",
+		"translation": "навчальний предмет",
+		"example": "Las Matemáticas son mi *asignatura* favorita."
+	},
+	{
+		"id": "w200-3",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "la nota, las notas",
+		"translation": "оцінка",
+		"example": "En el examen de Historia saqué una *nota* muy alta: un nueve."
+	},
+	{
+		"id": "w200-4",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "los deberes",
+		"translation": "домашнє завдання",
+		"example": "Antes de salir tengo que hacer los *deberes* para mañana."
+	},
+	{
+		"id": "w200-5",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "aprobar",
+		"translation": "скласти іспит",
+		"example": "He estudiado mucho porque quiero *aprobar* y no repetir el examen."
+	},
+	{
+		"id": "w200-6",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "suspender",
+		"translation": "не скласти іспит",
+		"example": "Si no abres los libros, vas a *suspender* y tendrás que repetir el examen."
+	},
+	{
+		"id": "w200-7",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "la carrera, las carreras",
+		"translation": "спеціальність в університеті",
+		"example": "Mi hermana estudia la *carrera* de Derecho en Lviv."
+	},
+	{
+		"id": "w200-8",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "la universidad, las universidades",
+		"translation": "університет",
+		"example": "Después del Bachillerato quiero ir a la *universidad*."
+	},
+	{
+		"id": "w200-9",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "la matrícula, las matrículas",
+		"translation": "зарахування на навчання",
+		"example": "El plazo para hacer la *matrícula* del curso termina el viernes."
+	},
+	{
+		"id": "w200-10",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "la beca, las becas",
+		"translation": "стипендія",
+		"example": "Como sacó muy buenas notas, le dieron una *beca* para estudiar gratis."
+	},
+	{
+		"id": "w200-11",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "el título, los títulos",
+		"translation": "диплом",
+		"example": "Al terminar la carrera recibes el *título* de ingeniero."
+	},
+	{
+		"id": "w200-12",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "las prácticas",
+		"translation": "виробнича практика",
+		"example": "En verano hago las *prácticas* en una clínica para aprender el oficio."
+	},
+	{
+		"id": "w200-13",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "la profesión, las profesiones",
+		"translation": "професія",
+		"example": "¿Qué *profesión* quieres tener: médico, abogado o arquitecto?"
+	},
+	{
+		"id": "w200-14",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "el empleo, los empleos",
+		"translation": "місце роботи, зайнятість",
+		"example": "Lleva un año en paro y busca *empleo*."
+	},
+	{
+		"id": "w200-15",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "el puesto, los puestos",
+		"translation": "посада",
+		"example": "Hay un *puesto* libre de recepcionista en el hotel."
+	},
+	{
+		"id": "w200-16",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "el sueldo, los sueldos",
+		"translation": "зарплата",
+		"example": "A final de mes la empresa me paga el *sueldo*."
+	},
+	{
+		"id": "w200-17",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "la entrevista, las entrevistas",
+		"translation": "співбесіда",
+		"example": "Mañana tengo una *entrevista* de trabajo con la directora."
+	},
+	{
+		"id": "w200-18",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "el currículum, los currículums",
+		"translation": "резюме",
+		"example": "Envié mi *currículum* con mis estudios y mi experiencia a la empresa."
+	},
+	{
+		"id": "w200-19",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "la experiencia, las experiencias",
+		"translation": "досвід",
+		"example": "Para este trabajo piden dos años de *experiencia*."
+	},
+	{
+		"id": "w200-20",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "dedicarse",
+		"translation": "займатися як роботою",
+		"example": "Mi tío quiere *dedicarse* a la enseñanza."
+	},
+	{
+		"id": "w200-21",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "la biblioteca, las bibliotecas",
+		"translation": "бібліотека",
+		"example": "Saqué este libro prestado de la *biblioteca*."
+	},
+	{
+		"id": "w200-22",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "el profesor, los profesores",
+		"translation": "вчитель",
+		"example": "El *profesor* de Física explica muy bien."
+	},
+	{
+		"id": "w200-23",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "el alumno, los alumnos",
+		"translation": "учень",
+		"example": "En mi clase hay veinticinco *alumnos*."
+	},
+	{
+		"id": "w200-24",
+		"theory": 200,
+		"group": "vocabulary-by-theme",
+		"word": "el horario, los horarios",
+		"translation": "розклад занять",
+		"example": "Según el *horario*, los martes tenemos Inglés a primera hora."
+	},
+	{
+		"id": "w205-1",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "el billete, los billetes",
+		"translation": "квиток на проїзд",
+		"example": "He comprado el *billete* de tren por internet."
+	},
+	{
+		"id": "w205-2",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "de ida y vuelta",
+		"translation": "туди й назад",
+		"example": "Voy a Toledo y regreso el domingo: quiero un billete *de ida y vuelta*."
+	},
+	{
+		"id": "w205-3",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "el horario, los horarios",
+		"translation": "розклад руху",
+		"example": "Según el *horario*, el autobús pasa cada diez minutos."
+	},
+	{
+		"id": "w205-4",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "la taquilla, las taquillas",
+		"translation": "квиткова каса",
+		"example": "Puedes pagar el billete en la *taquilla* de la estación."
+	},
+	{
+		"id": "w205-5",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "el andén, los andenes",
+		"translation": "платформа",
+		"example": "Los pasajeros esperan de pie en el *andén* a que llegue el tren."
+	},
+	{
+		"id": "w205-6",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "la salida, las salidas",
+		"translation": "відправлення",
+		"example": "La *salida* del tren es a las ocho y la llegada, a las doce."
+	},
+	{
+		"id": "w205-7",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "la llegada, las llegadas",
+		"translation": "прибуття",
+		"example": "Después de la *llegada* a Odesa te llamo desde la estación."
+	},
+	{
+		"id": "w205-8",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "el retraso, los retrasos",
+		"translation": "запізнення",
+		"example": "El tren lleva veinte minutos de *retraso*."
+	},
+	{
+		"id": "w205-9",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "perder el tren",
+		"translation": "не встигнути на поїзд",
+		"example": "Date prisa o vamos a *perder el tren*."
+	},
+	{
+		"id": "w205-10",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "hacer transbordo",
+		"translation": "робити пересадку",
+		"example": "En Madrid tenemos que *hacer transbordo*."
+	},
+	{
+		"id": "w205-11",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "subir",
+		"translation": "сідати в транспорт",
+		"example": "El autobús ya está aquí: podemos *subir* y buscar asiento."
+	},
+	{
+		"id": "w205-12",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "bajar",
+		"translation": "виходити з транспорту",
+		"example": "Esta es nuestra parada, tenemos que *bajar* del autobús."
+	},
+	{
+		"id": "w205-13",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "el aeropuerto, los aeropuertos",
+		"translation": "аеропорт",
+		"example": "El avión aterriza en el *aeropuerto* de Barcelona."
+	},
+	{
+		"id": "w205-14",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "el vuelo, los vuelos",
+		"translation": "авіарейс",
+		"example": "Nuestro *vuelo* a Málaga dura tres horas en avión."
+	},
+	{
+		"id": "w205-15",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "el equipaje",
+		"translation": "багаж",
+		"example": "Mi *equipaje* son una maleta y una mochila."
+	},
+	{
+		"id": "w205-16",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "la maleta, las maletas",
+		"translation": "валіза",
+		"example": "Meto la ropa en la *maleta* antes del viaje."
+	},
+	{
+		"id": "w205-17",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "reservar",
+		"translation": "бронювати",
+		"example": "Conviene *reservar* el hotel con tiempo, porque en verano se llena."
+	},
+	{
+		"id": "w205-18",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "la habitación doble, las habitaciones dobles",
+		"translation": "двомісний номер",
+		"example": "Mis padres duermen en una *habitación doble* del hotel."
+	},
+	{
+		"id": "w205-19",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "la recepción, las recepciones",
+		"translation": "рецепція готелю",
+		"example": "Las llaves del cuarto se piden en la *recepción* del hotel."
+	},
+	{
+		"id": "w205-20",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "la parada, las paradas",
+		"translation": "зупинка",
+		"example": "El autobús se detiene en cada *parada*."
+	},
+	{
+		"id": "w205-21",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "el semáforo, los semáforos",
+		"translation": "світлофор",
+		"example": "El *semáforo* está en rojo, no cruces."
+	},
+	{
+		"id": "w205-22",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "el cruce, los cruces",
+		"translation": "перехрестя",
+		"example": "En el *cruce* de las dos avenidas hay mucho tráfico."
+	},
+	{
+		"id": "w205-23",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "girar",
+		"translation": "повертати",
+		"example": "En la farmacia tienes que *girar* a la izquierda."
+	},
+	{
+		"id": "w205-24",
+		"theory": 205,
+		"group": "vocabulary-by-theme",
+		"word": "todo recto",
+		"translation": "прямо",
+		"example": "No gires a ningún lado, sigue *todo recto*."
+	},
+	{
+		"id": "w209-1",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "el medio ambiente",
+		"translation": "довкілля",
+		"example": "Reciclar ayuda a cuidar el *medio ambiente*."
+	},
+	{
+		"id": "w209-2",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "el bosque, los bosques",
+		"translation": "ліс",
+		"example": "En el *bosque* hay muchos pinos y robles."
+	},
+	{
+		"id": "w209-3",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "el río, los ríos",
+		"translation": "річка",
+		"example": "El Dnipró es un *río* muy ancho."
+	},
+	{
+		"id": "w209-4",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "la montaña, las montañas",
+		"translation": "гора",
+		"example": "Los Cárpatos tienen más de una *montaña* cubierta de nieve."
+	},
+	{
+		"id": "w209-5",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "la lluvia, las lluvias",
+		"translation": "дощ",
+		"example": "Coge el paraguas, porque anuncian *lluvia*."
+	},
+	{
+		"id": "w209-6",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "la nieve",
+		"translation": "сніг",
+		"example": "En enero el parque está blanco por la *nieve*."
+	},
+	{
+		"id": "w209-7",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "la niebla",
+		"translation": "туман",
+		"example": "Con tanta *niebla* no se ven las casas de enfrente."
+	},
+	{
+		"id": "w209-8",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "la tormenta, las tormentas",
+		"translation": "гроза",
+		"example": "Durante la *tormenta* hubo truenos y relámpagos."
+	},
+	{
+		"id": "w209-9",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "llover",
+		"translation": "дощити",
+		"example": "Las nubes están muy negras, va a *llover*."
+	},
+	{
+		"id": "w209-10",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "nevar",
+		"translation": "сніжити",
+		"example": "Hace mucho frío, creo que va a *nevar* y todo quedará blanco."
+	},
+	{
+		"id": "w209-11",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "nublado",
+		"translation": "хмарний, захмарений",
+		"example": "Hoy no se ve el sol: el cielo está *nublado*."
+	},
+	{
+		"id": "w209-12",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "la sequía, las sequías",
+		"translation": "посуха",
+		"example": "La *sequía* dura meses y los embalses no tienen agua."
+	},
+	{
+		"id": "w209-13",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "la inundación, las inundaciones",
+		"translation": "повінь",
+		"example": "El río se desbordó y la *inundación* llenó las calles de agua."
+	},
+	{
+		"id": "w209-14",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "el incendio, los incendios",
+		"translation": "пожежа",
+		"example": "Los bomberos apagaron el *incendio* del bosque."
+	},
+	{
+		"id": "w209-15",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "el terremoto, los terremotos",
+		"translation": "землетрус",
+		"example": "Durante el *terremoto* temblaron las paredes y el suelo."
+	},
+	{
+		"id": "w209-16",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "la contaminación",
+		"translation": "забруднення",
+		"example": "El humo de los coches causa *contaminación* del aire."
+	},
+	{
+		"id": "w209-17",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "contaminar",
+		"translation": "забруднювати",
+		"example": "Las fábricas no deben *contaminar* los ríos con sus aguas sucias."
+	},
+	{
+		"id": "w209-18",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "la basura",
+		"translation": "сміття",
+		"example": "No tires la *basura* al suelo, hay papeleras."
+	},
+	{
+		"id": "w209-19",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "reciclar",
+		"translation": "переробляти відходи",
+		"example": "Separamos el papel y el vidrio para *reciclar*."
+	},
+	{
+		"id": "w209-20",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "el contenedor, los contenedores",
+		"translation": "контейнер для відходів",
+		"example": "Echa las cajas de cartón en el *contenedor* azul."
+	},
+	{
+		"id": "w209-21",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "ahorrar",
+		"translation": "заощаджувати",
+		"example": "Cierra el grifo para *ahorrar* agua."
+	},
+	{
+		"id": "w209-22",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "proteger",
+		"translation": "захищати",
+		"example": "Debemos *proteger* a los animales en peligro."
+	},
+	{
+		"id": "w209-23",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "plantar",
+		"translation": "саджати рослини",
+		"example": "El sábado vamos a *plantar* árboles jóvenes en el parque."
+	},
+	{
+		"id": "w209-24",
+		"theory": 209,
+		"group": "vocabulary-by-theme",
+		"word": "el cambio climático",
+		"translation": "зміна клімату",
+		"example": "El *cambio climático* hace que la temperatura del planeta suba."
+	}
+]

@@ -1,0 +1,52 @@
+{
+	"n": 197,
+	"slug": "197-health-food-and-sport",
+	"title": {
+		"en": "Health, food and sport",
+		"ua": "Здоров’я, харчування та спорт"
+	},
+	"short": {
+		"en": "This topic helps you talk about healthy habits, food, sport and a visit to the doctor. Pain is often expressed with doler: Me duele la cabeza (I have a headache), Me duelen las piernas (my legs hurt). Fever and cough go with tener: Tengo fiebre y tos. Advice sounds like this: Tienes que dormir más (you have to sleep more) or Deberías comer más fruta (you should eat more fruit).",
+		"ua": "Ця тема допомагає говорити про здорові звички, їжу, спорт і візит до лікаря. Про біль часто кажуть із дієсловом doler: «Me duele la cabeza» (у мене болить голова), «Me duelen las piernas» (у мене болять ноги). Про температуру й кашель кажуть із tener: «Tengo fiebre y tos». Порада звучить так: «Tienes que dormir más» (тобі треба більше спати) або «Deberías comer más fruta» (тобі варто їсти більше фруктів)."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Articles about habits, sports club notices and dialogues at the doctor's or at the chemist's are typical НМТ reading material. You need to understand what a person should do and what they must not do. The same words help you if you feel ill on a trip to Spain.",
+			"rules": "A healthy life is usually described through three things: food, movement and rest. Meals in Spain have their own names: el desayuno (breakfast), la comida (lunch), la merienda (afternoon snack), la cena (dinner), with the verbs desayunar, comer, merendar, cenar. For sport you say hacer deporte, practicar natación or jugar al baloncesto. When you are ill, you say what hurts and what you have. A question about health is often ¿Qué te pasa? (what is wrong with you?), and the answer names the symptoms: Tengo dolor de estómago (I have a stomach ache).",
+			"method": "Food: la fruta (fruit), las verduras (vegetables), las legumbres (beans, lentils), la carne (meat), el pescado (fish as food), los dulces (sweets), el agua (f) (water), sano or saludable (healthy). Sport: entrenar (to train), el entrenador, la entrenadora (coach), el partido (match), el equipo (team), ganar (to win), perder, pierdo (to lose), correr (to run), nadar (to swim). Illness: el médico, la médica (doctor), pedir cita (to make an appointment), la fiebre (fever), la tos (cough), el dolor (pain), estar resfriado (to have a cold), la farmacia (chemist's), el jarabe (syrup), la pastilla (tablet), la receta (prescription, also a cooking recipe). Verb forms: doler, me duele, me duelen; jugar, juego; dormir, duermo; merendar, meriendo.",
+			"example": "First find out what the text is: advice, an advertisement or a dialogue with a doctor. Then mark the words of obligation and prohibition: hay que, tienes que, deberías, no debes. In a gap with doler, find the part of the body: one part takes duele, several take duelen. With sport names look at the verb: a game takes jugar a, and natación takes hacer or practicar. For advice with no particular person use hay que and the infinitive: Hay que beber agua.",
+			"mistakes": "Task: choose the right form. Desde ayer me ___ mucho los pies (duele, duelen, dolemos). Solution: the thing that hurts is the subject of the sentence. Los pies is plural, so the verb is plural too. The word me only shows who feels the pain. Answer: duelen. Try it: Los lunes mi amiga juega ___ voleibol: al or en. (Answer: al.)",
+			"practice": "Do not copy the Ukrainian structure: for \"I have a sore throat\" you say Me duele la garganta, with the article and without mi. El pez is a live fish, el pescado is fish on the plate. Estar constipado means to have a cold, not a stomach problem. Agua is feminine, although we say el agua: el agua fría. After jugar use a and the article: jugar al tenis. In much of Latin America the article is often left out.",
+			"related": "Gustar, encantar, doler (#89); The imperative: commands and prohibitions (#126); Condicional Simple: politeness, advice, wishes (#119)"
+		},
+		"ua": {
+			"idea": "Статті про звички, оголошення спортивних секцій і діалоги в лікаря чи в аптеці типові для читання на НМТ. Треба розуміти, що людині варто робити, а чого не можна. Ті самі слова допоможуть, якщо ви захворієте під час поїздки до Іспанії.",
+			"rules": "Здоровий спосіб життя зазвичай описують через три речі: їжу, рух і відпочинок. Прийоми їжі в Іспанії мають свої назви: el desayuno (сніданок), la comida (обід), la merienda (підвечірок), la cena (вечеря), а дієслова desayunar, comer, merendar, cenar. Про спорт кажуть hacer deporte, practicar natación або jugar al baloncesto. Коли людина хворіє, вона каже, що болить і які має симптоми. Про здоров’я часто питають «¿Qué te pasa?» (що з тобою?), а у відповідь називають симптоми: «Tengo dolor de estómago» (у мене болить живіт).",
+			"method": "Їжа: la fruta (фрукти), las verduras (овочі), las legumbres (бобові), la carne (м’ясо), el pescado (риба як страва), los dulces (солодощі), el agua (f) (вода), sano або saludable (здоровий, корисний). Спорт: entrenar (тренуватися), el entrenador, la entrenadora (тренер, тренерка), el partido (матч), el equipo (команда), ganar (вигравати), perder, pierdo (програвати), correr (бігати), nadar (плавати). Хвороба: el médico, la médica (лікар, лікарка), pedir cita (записатися на прийом), la fiebre (жар), la tos (кашель), el dolor (біль), estar resfriado (бути застудженим), la farmacia (аптека), el jarabe (сироп), la pastilla (таблетка), la receta (лікарський рецепт, а також рецепт страви). Форми дієслів: doler, me duele, me duelen; jugar, juego; dormir, duermo; merendar, meriendo. Вислів dolor de cabeza означає головний біль, а dolor de muelas зубний.",
+			"example": "Спочатку визначте, що це за текст: порада, реклама чи розмова з лікарем. Потім позначте слова обов’язку й заборони: hay que, tienes que, deberías, no debes. У пропуску з doler знайдіть частину тіла: якщо вона одна, потрібно duele, якщо кілька, то duelen. Біля назви спорту дивіться на дієслово: з грою вживають jugar a, а з natación hacer або practicar. Пораду без конкретної особи будують із hay que та інфінітивом: «Hay que beber agua» (треба пити воду).",
+			"mistakes": "Завдання: виберіть форму. «Desde ayer me ___ mucho los pies» (duele, duelen, dolemos). Розв’язання: те, що болить, є підметом речення. Los pies стоїть у множині, тому й дієслово має бути в множині. Слово me лише показує, хто відчуває біль. Відповідь: duelen. Спробуйте самі: «Los lunes mi amiga juega ___ voleibol»: al чи en. (Відповідь: al.)",
+			"practice": "Не копіюйте українську будову: «у мене болить горло» буде «Me duele la garganta», з артиклем і без mi. El pez означає живу рибу, а el pescado рибу на тарілці. Estar constipado означає бути застудженим, а не мати проблеми з травленням. Agua жіночого роду, хоча кажуть el agua: el agua fría. Після jugar потрібні a та артикль: jugar al tenis, тоді як українською кажуть «грати в теніс». У багатьох країнах Латинської Америки артикль часто опускають. Із дієсловом tener симптоми називають без артикля: tengo tos, tengo fiebre.",
+			"related": "Gustar, encantar, doler: мені подобається (#89); Наказовий спосіб: ствердження й заборона (#126); Condicional Simple: ввічливість, порада, бажання (#119)"
+		}
+	}
+}

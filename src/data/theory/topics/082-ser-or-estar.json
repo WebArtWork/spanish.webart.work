@@ -1,0 +1,52 @@
+{
+	"n": 82,
+	"slug": "082-ser-or-estar",
+	"title": {
+		"en": "Ser or estar",
+		"ua": "Ser чи estar"
+	},
+	"short": {
+		"en": "Spanish has two verbs for \"to be\". Ser says who or what something is, where it comes from, what it is like by nature, and when or where an event takes place: Soy de Lviv (I am from Lviv). Estar says where a person or thing is and in what state: Estoy en casa (I am at home), Estoy cansado (I am tired). Some adjectives change meaning with the verb.",
+		"ua": "В іспанській є два дієслова зі значенням «бути». Ser показує, хто чи що це, звідки, яке за своєю природою, а також коли й де відбувається подія: «Soy de Lviv» (я зі Львова). Estar показує, де перебуває людина чи річ і в якому вона стані: «Estoy en casa» (я вдома), «Estoy cansado» (я втомлений). Деякі прикметники змінюють значення залежно від дієслова."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Ukrainian usually leaves \"to be\" out in the present: «я вдома», «вона лікарка». In Spanish a verb is needed, and there are two of them. Choosing ser or estar is tested in almost every set of grammar tasks, and the wrong choice can change the meaning.",
+			"rules": "Ser presents a feature that describes or identifies: identity, profession, nationality, origin, material, character, day and time. Estar presents a location or a state, often the result of a change: Mi ventana está rota (my window is broken). The difference is not simply long and short: Madrid está en España is permanent and still takes estar, because it is a location.",
+			"method": "Forms of ser: soy, eres, es, somos, sois, son. Forms of estar: estoy, estás, está, estamos, estáis, están. Ser: Ana es médica (Ana is a doctor); La mesa es de madera (the table is made of wood); Hoy es martes (today is Tuesday); La fiesta es en mi casa (the party is at my place, an event). Estar: El libro está en la mesa (the book is on the table); Estamos contentos (we are happy); bien and mal: Estoy bien (I am fine); estar + gerund for an action in progress: Estoy leyendo (I am reading). Meaning changes: ser listo (to be clever), estar listo (to be ready); ser aburrido (to be boring), estar aburrido (to be bored); ser rico (to be rich), estar rico (to taste good); ser malo (to be bad), estar malo (to be ill).",
+			"example": "Look at what follows the gap. A noun (with or without an article) takes ser. A place of a person or thing takes estar, but the place of an event such as a concert, a lesson or a match takes ser. With an adjective ask: is it what the person is like, or how they are now? Words such as hoy, ahora, ya and todavía often point to a state, but check the meaning: Hoy es lunes is still ser.",
+			"mistakes": "Task: fill in the gaps: \"Mi hermano ___ muy alegre, pero hoy ___ triste.\" Solution: the first part describes his character, so es. The second describes his mood today, so está. Answer: Mi hermano es muy alegre, pero hoy está triste (my brother is very cheerful, but today he is sad). Try it: \"El partido ___ en el estadio, y nosotros ya ___ allí.\" (Answer: es, estamos.)",
+			"practice": "Do not say Lviv es en Ucrania: a city is located, so está. Do not say Soy bien: with bien and mal use estar. Muerto takes estar (Está muerto, he is dead), although death lasts. Many adjectives can go with both verbs, and then the sentence means something different: La sopa es fría (it is a soup that is served cold) and La sopa está fría (it has cooled down). Note also the accent marks: está is a verb, esta means this. The passive with ser is a separate topic.",
+			"related": "The present: stem-changing and irregular verbs (#85); Articles: el, un or no article (#3); The passive and sentences with se (#169)"
+		},
+		"ua": {
+			"idea": "Українською в теперішньому часі дієслово «бути» зазвичай пропускають: «я вдома», «вона лікарка». Іспанською дієслово потрібне, причому їх два. Вибір ser чи estar перевіряють майже в кожному наборі граматичних завдань, а помилка може змінити зміст.",
+			"rules": "Ser подає ознаку, яка описує або визначає: особу, професію, національність, походження, матеріал, вдачу, день і час. Estar подає місце або стан, часто як наслідок зміни: «Mi ventana está rota» (моє вікно розбите). Різниця не зводиться до «постійно» й «тимчасово»: «Madrid está en España» (Мадрид розташований в Іспанії) є сталим фактом, але потребує estar, бо це місце.",
+			"method": "Форми ser: soy, eres, es, somos, sois, son. Форми estar: estoy, estás, está, estamos, estáis, están. Ser: «Ana es médica» (Ана лікарка); «La mesa es de madera» (стіл дерев’яний); «Hoy es martes» (сьогодні вівторок); «La fiesta es en mi casa» (вечірка буде в мене, це подія). Estar: «El libro está en la mesa» (книжка на столі); «Estamos contentos» (ми задоволені); з bien та mal: «Estoy bien» (у мене все добре); estar + герундій для дії, що триває: «Estoy leyendo» (я зараз читаю). Зміна значення: ser listo (бути кмітливим), estar listo (бути готовим); ser aburrido (бути нудним), estar aburrido (нудьгувати); ser rico (бути багатим), estar rico (бути смачним); ser malo (бути поганим), estar malo (хворіти).",
+			"example": "Подивіться, що стоїть після пропуску. Іменник (з артиклем чи без) потребує ser. Місце людини чи речі потребує estar, але місце події (концерту, уроку, матчу) потребує ser. З прикметником запитайте: це те, якою є людина, чи те, як вона зараз почувається? Слова hoy (сьогодні), ahora (зараз), ya (вже) і todavía (ще) часто вказують на стан, але перевіряйте зміст: у «Hoy es lunes» все одно ser.",
+			"mistakes": "Завдання: заповніть пропуски: «Mi hermano ___ muy alegre, pero hoy ___ triste». Розв’язання: перша частина описує вдачу брата, тому es. Друга описує його настрій сьогодні, тому está. Відповідь: «Mi hermano es muy alegre, pero hoy está triste» (мій брат дуже веселий, але сьогодні сумний). Спробуйте самі: «El partido ___ en el estadio, y nosotros ya ___ allí» (матч на стадіоні, і ми вже там). (Відповідь: es, estamos.)",
+			"practice": "Не кажіть «Lviv es en Ucrania»: місто розташоване, тому está. Не кажіть «Soy bien»: з bien та mal уживають estar. Muerto (мертвий) поєднується з estar («Está muerto»), хоч смерть і назавжди. Багато прикметників можливі з обома дієсловами, але зміст різний: «La sopa es fría» (це суп, який подають холодним) і «La sopa está fría» (суп охолов). Зважайте й на знак наголосу: está є дієсловом, а esta означає «ця». Пасивний стан із ser є окремою темою.",
+			"related": "Presente: дієслова з чергуванням і неправильні (#85); Артикль: el, un чи без артикля (#3); Пасивний стан і речення з se (#169)"
+		}
+	}
+}
