@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spanish.webart.work/sitemap.xml
