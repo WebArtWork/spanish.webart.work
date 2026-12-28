@@ -1,74 +1,76 @@
 {
 	"_id": "",
-	"logo": "/logo.svg",
-	"name": "Spanish",
-	"title": "Spanish | Learn it, practise it, prove it",
-	"description": "Spanish for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+	"logo": "/logo.png",
+	"name": "Іспанська мова",
+	"title": "Іспанська мова | Вивчайте й практикуйтеся",
+	"description": "Іспанська для школярів і підготовки до НМТ. У програмі 30 уроків з граматики, лексики й читання українською та англійською.",
 	"siteUrl": "https://spanish.webart.work",
-	"image": "https://spanish.webart.work/logo.svg",
+	"image": "https://spanish.webart.work/logo.png",
 	"defaultSeo": {
-		"title": "Spanish | Learn it, practise it, prove it",
-		"description": "Spanish for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+		"title": "Іспанська мова | Вивчайте й практикуйтеся",
+		"description": "Іспанська для школярів і підготовки до НМТ. У програмі 30 уроків з граматики, лексики й читання українською та англійською.",
 		"image": "/seo/cover.jpg"
 	},
 	"pageSeo": {
 		"/": {
-			"title": "Spanish | Learn it, practise it, prove it",
-			"description": "Spanish for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+			"title": "Іспанська мова | Вивчайте й практикуйтеся",
+			"description": "Іспанська для школярів і підготовки до НМТ. У програмі 30 уроків з граматики, лексики й читання українською та англійською.",
 			"image": "/seo/cover.jpg"
 		},
 		"/theory": {
-			"title": "Spanish theories",
-			"description": "Explore all 30 Spanish theories across 16 topics, short and detailed.",
-			"image": "/seo/cover.jpg"
+			"title": "Теорії з іспанської мови",
+			"description": "Читайте уроки з граматики, лексики й читання з короткими та докладними поясненнями.",
+			"image": "/seo/theory.jpg"
 		},
 		"/theory/print/short": {
-			"title": "Print short Spanish theories",
-			"robots": "noindex, nofollow"
+			"title": "Короткі теорії з іспанської мови",
+			"robots": "noindex, nofollow",
+			"image": "/seo/theory.jpg"
 		},
 		"/theory/print/full": {
-			"title": "Print full Spanish theories",
-			"robots": "noindex, nofollow"
+			"title": "Повні теорії з іспанської мови",
+			"robots": "noindex, nofollow",
+			"image": "/seo/theory.jpg"
 		},
 		"/practice": {
-			"title": "Spanish practice",
-			"description": "Spanish questions on every lesson, checked instantly, with a rating that follows your progress.",
-			"image": "/seo/cover.jpg"
+			"title": "Практика з іспанської мови",
+			"description": "Виконуйте вправи з іспанської мови й одразу отримуйте результат.",
+			"image": "/seo/practice.jpg"
 		},
 		"/climb": {
-			"title": "Spanish climb",
-			"description": "Spanish questions matched to your rank: answer one and you climb, miss one and you drop.",
-			"image": "/seo/cover.jpg"
+			"title": "Сходження",
+			"description": "Відповідайте на запитання відповідно до вашого рейтингу й просувайтеся далі.",
+			"image": "/seo/climb.jpg"
 		},
 		"/world": {
-			"title": "Spanish World",
-			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
-			"image": "/seo/cover.jpg"
+			"title": "Світ іспанської мови",
+			"description": "Відвідуйте тематичні зали, читайте теорії та відповідайте на запитання.",
+			"image": "/seo/world.jpg"
 		},
 		"/privacy": {
-			"title": "Privacy policy",
-			"description": "How Spanish handles account information and study progress.",
-			"image": "/seo/cover.jpg"
+			"title": "Політика конфіденційності",
+			"description": "Як ми обробляємо дані облікового запису й навчального прогресу.",
+			"image": "/seo/privacy.jpg"
 		},
 		"/support": {
-			"title": "Support",
-			"description": "Contact the Spanish learning platform team.",
-			"image": "/seo/cover.jpg"
+			"title": "Підтримка",
+			"description": "Зв’яжіться з командою навчальної платформи.",
+			"image": "/seo/support.jpg"
 		},
 		"/licenses": {
-			"title": "Licenses and credits",
-			"description": "Software licenses and credits for Spanish.",
-			"image": "/seo/cover.jpg"
+			"title": "Ліцензії та подяки",
+			"description": "Ліцензії програмного забезпечення та подяки авторам.",
+			"image": "/seo/licenses.jpg"
 		},
 		"/sign-in": {
-			"title": "Sign in",
+			"title": "Увійти",
 			"robots": "noindex, nofollow",
-			"image": "/seo/cover.jpg"
+			"image": "/seo/sign-in.jpg"
 		},
 		"/profile": {
-			"title": "Your Spanish profile",
+			"title": "Ваш профіль",
 			"robots": "noindex, nofollow",
-			"image": "/seo/cover.jpg"
+			"image": "/seo/profile.jpg"
 		},
 		"/theory/003-articles-el-un-or-no-article": {
 			"title": "Articles: el, un or no article",
